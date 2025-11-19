@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Coloring Book Creator",
+  "description": "A specialized creative tool powered by Gemini 2.5 Flash Image to generate custom 50-page coloring books based on user-selected themes.",
+  "requestFramePermissions": []
+}
